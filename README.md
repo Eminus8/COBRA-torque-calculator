@@ -1,2 +1,2 @@
 # COBRA-torque-calculator
-calculator for torque requirements of a project COBRA joint. 
+calculator for the torque needed for the robot to form a closed loop
